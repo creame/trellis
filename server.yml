@@ -30,7 +30,7 @@
     - { role: logrotate, tags: [logrotate] }
     - { role: composer, tags: [composer] }
     - { role: wp-cli, tags: [wp-cli] }
-    - { role: wordpress-setup, tags: [wordpress, wordpress-setup, letsencrypt] }
+    - { role: wordpress-setup, tags: [wordpress, wordpress-setup] }
     - { role: reboot-required, tags: [reboot-required, always] }
 
 - name: Setup unattended-upgrades
