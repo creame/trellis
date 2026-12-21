@@ -58,7 +58,7 @@ cloudflare_trusted_proxies: "{{ cloudflare_trusted_proxies_ipv4 + cloudflare_tru
 h5bp_expires_enabled: true
 
 # PHP
-php_version: "8.4"
+php_version: "8.5"
 php_memory_limit: 256M
 php_extensions_custom:
   "php{{ php_version }}-soap": "{{ apt_package_state }}"
